@@ -1,0 +1,157 @@
+[  448825ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[  449509ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  449838ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[  449841ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  843938ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[  843961ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  847522ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[  847525ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  852820ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[  852823ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  912056ms] [ERROR] ./src/lib/prompts/generation.tsx:28:109
+Parsing ecmascript source code failed
+  26 |
+  27 | ## Visual Design Guidelines
+> 28 | STOP creating "standard SaaS" layouts. AVOID the generic `max-w-7xl mx-auto px-4` containers, standard `p-6` cards, and predictable indigo/blue color schemes. Aim for high-end, award-winning visual originality:
+     |                                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 29 |
+     | ^
+> 30 | * **Anti-Standard Layouts**:
+     | ^
+> 31 |   - **Break the Grid**: Use negative margins (`-mt-12`), absolute positioning, and overlapping elements to create depth.
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  32 |   - **Asymmetry**: Avoid perfectly centered content. Use unbalanced but harmonious layouts.
+  33 |   - **Full-Bleed Elements**: Let images or background sections bleed off the edges of the viewport.
+  34 |   - **Organic Shapes**: Use `clip-path` or irregular `border-radius` (e.g., \`rounded-[2rem_1rem_4rem_2rem]\`) instead of perfect rectangles.
+
+Expression expected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:1225
+[  912271ms] [ERROR] ./src/lib/prompts/generation.tsx:28:109
+Parsing ecmascript source code failed
+  26 |
+  27 | ## Visual Design Guidelines
+> 28 | STOP creating "standard SaaS" layouts. AVOID the generic `max-w-7xl mx-auto px-4` containers, standard `p-6` cards, and predictable indigo/blue color schemes. Aim for high-end, award-winning visual originality:
+     |                                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 29 |
+     | ^
+> 30 | * **Anti-Standard Layouts**:
+     | ^
+> 31 |   - **Break the Grid**: Use negative margins (`-mt-12`), absolute positioning, and overlapping elements to create depth.
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  32 |   - **Asymmetry**: Avoid perfectly centered content. Use unbalanced but harmonious layouts.
+  33 |   - **Full-Bleed Elements**: Let images or background sections bleed off the edges of the viewport.
+  34 |   - **Organic Shapes**: Use `clip-path` or irregular `border-radius` (e.g., \`rounded-[2rem_1rem_4rem_2rem]\`) instead of perfect rectangles.
+
+Expression expected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:1225
+[  912304ms] [ERROR] ./src/lib/prompts/generation.tsx:28:109
+Parsing ecmascript source code failed
+  26 |
+  27 | ## Visual Design Guidelines
+> 28 | STOP creating "standard SaaS" layouts. AVOID the generic `max-w-7xl mx-auto px-4` containers, standard `p-6` cards, and predictable indigo/blue color schemes. Aim for high-end, award-winning visual originality:
+     |                                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 29 |
+     | ^
+> 30 | * **Anti-Standard Layouts**:
+     | ^
+> 31 |   - **Break the Grid**: Use negative margins (`-mt-12`), absolute positioning, and overlapping elements to create depth.
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  32 |   - **Asymmetry**: Avoid perfectly centered content. Use unbalanced but harmonious layouts.
+  33 |   - **Full-Bleed Elements**: Let images or background sections bleed off the edges of the viewport.
+  34 |   - **Organic Shapes**: Use `clip-path` or irregular `border-radius` (e.g., \`rounded-[2rem_1rem_4rem_2rem]\`) instead of perfect rectangles.
+
+Expression expected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:1225
+[  912505ms] [ERROR] ./src/lib/prompts/generation.tsx:28:109
+Parsing ecmascript source code failed
+  26 |
+  27 | ## Visual Design Guidelines
+> 28 | STOP creating "standard SaaS" layouts. AVOID the generic `max-w-7xl mx-auto px-4` containers, standard `p-6` cards, and predictable indigo/blue color schemes. Aim for high-end, award-winning visual originality:
+     |                                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 29 |
+     | ^
+> 30 | * **Anti-Standard Layouts**:
+     | ^
+> 31 |   - **Break the Grid**: Use negative margins (`-mt-12`), absolute positioning, and overlapping elements to create depth.
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  32 |   - **Asymmetry**: Avoid perfectly centered content. Use unbalanced but harmonious layouts.
+  33 |   - **Full-Bleed Elements**: Let images or background sections bleed off the edges of the viewport.
+  34 |   - **Organic Shapes**: Use `clip-path` or irregular `border-radius` (e.g., \`rounded-[2rem_1rem_4rem_2rem]\`) instead of perfect rectangles.
+
+Expression expected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:1225
+[  912514ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/api/chat:0
+[  923053ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  923094ms] Error: ./src/lib/prompts/generation.tsx:28:109
+Parsing ecmascript source code failed
+  26 |
+  27 | ## Visual Design Guidelines
+> 28 | STOP creating "standard SaaS" layouts. AVOID the generic `max-w-7xl mx-auto px-4` containers, standard `p-6` cards, and predictable indigo/blue color schemes. Aim for high-end, award-winning visual originality:
+     |                                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 29 |
+     | ^
+> 30 | * **Anti-Standard Layouts**:
+     | ^
+> 31 |   - **Break the Grid**: Use negative margins (`-mt-12`), absolute positioning, and overlapping elements to create depth.
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  32 |   - **Asymmetry**: Avoid perfectly centered content. Use unbalanced but harmonious layouts.
+  33 |   - **Full-Bleed Elements**: Let images or background sections bleed off the edges of the viewport.
+  34 |   - **Organic Shapes**: Use `clip-path` or irregular `border-radius` (e.g., \`rounded-[2rem_1rem_4rem_2rem]\`) instead of perfect rectangles.
+
+Expression expected
+
+
+    at <unknown> (Error: ./src/lib/prompts/generation.tsx:28:109)
+    at Object.getCompilationErrors (file:///Users/irfan_yildirim/uigen-claude-practice-main2/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:725:59)
+    at DevBundlerService.getCompilationError (file:///Users/irfan_yildirim/uigen-claude-practice-main2/node_modules/next/dist/server/lib/dev-bundler-service.js:39:55)
+    at DevServer.getCompilationError (file:///Users/irfan_yildirim/uigen-claude-practice-main2/node_modules/next/dist/server/dev/next-dev-server.js:643:42)
+    at DevServer.findPageComponents (file:///Users/irfan_yildirim/uigen-claude-practice-main2/node_modules/next/dist/server/dev/next-dev-server.js:613:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/irfan_yildirim/uigen-claude-practice-main2/node_modules/next/dist/server/base-server.js:2619:26)
+[  923096ms] [ERROR] ./src/lib/prompts/generation.tsx:28:109
+Parsing ecmascript source code failed
+  26 |
+  27 | ## Visual Design Guidelines
+> 28 | STOP creating "standard SaaS" layouts. AVOID the generic `max-w-7xl mx-auto px-4` containers, standard `p-6` cards, and predictable indigo/blue color schemes. Aim for high-end, award-winning visual originality:
+     |                                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 29 |
+     | ^
+> 30 | * **Anti-Standard Layouts**:
+     | ^
+> 31 |   - **Break the Grid**: Use negative margins (`-mt-12`), absolute positioning, and overlapping elements to create depth.
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  32 |   - **Asymmetry**: Avoid perfectly centered content. Use unbalanced but harmonious layouts.
+  33 |   - **Full-Bleed Elements**: Let images or background sections bleed off the edges of the viewport.
+  34 |   - **Organic Shapes**: Use `clip-path` or irregular `border-radius` (e.g., \`rounded-[2rem_1rem_4rem_2rem]\`) instead of perfect rectangles.
+
+Expression expected @ http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__e2c08166._.js:11193
+[  923131ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/favicon.ico:0
+[  923151ms] [ERROR] ./src/lib/prompts/generation.tsx:28:109
+Parsing ecmascript source code failed
+  26 |
+  27 | ## Visual Design Guidelines
+> 28 | STOP creating "standard SaaS" layouts. AVOID the generic `max-w-7xl mx-auto px-4` containers, standard `p-6` cards, and predictable indigo/blue color schemes. Aim for high-end, award-winning visual originality:
+     |                                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 29 |
+     | ^
+> 30 | * **Anti-Standard Layouts**:
+     | ^
+> 31 |   - **Break the Grid**: Use negative margins (`-mt-12`), absolute positioning, and overlapping elements to create depth.
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  32 |   - **Asymmetry**: Avoid perfectly centered content. Use unbalanced but harmonious layouts.
+  33 |   - **Full-Bleed Elements**: Let images or background sections bleed off the edges of the viewport.
+  34 |   - **Organic Shapes**: Use `clip-path` or irregular `border-radius` (e.g., \`rounded-[2rem_1rem_4rem_2rem]\`) instead of perfect rectangles.
+
+Expression expected @ http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__e2c08166._.js:11193
+[  929322ms] [ERROR] ./src/lib/prompts/generation.tsx:28:109
+Parsing ecmascript source code failed
+  26 |
+  27 | ## Visual Design Guidelines
+> 28 | STOP creating "standard SaaS" layouts. AVOID the generic `max-w-7xl mx-auto px-4` containers, standard `p-6` cards, and predictable indigo/blue color schemes. Aim for high-end, award-winning visual originality:
+     |                                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 29 |
+     | ^
+> 30 | * **Anti-Standard Layouts**:
+     | ^
+> 31 |   - **Break the Grid**: Use negative margins (`-mt-12`), absolute positioning, and overlapping elements to create depth.
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  32 |   - **Asymmetry**: Avoid perfectly centered content. Use unbalanced but harmonious layouts.
+  33 |   - **Full-Bleed Elements**: Let images or background sections bleed off the edges of the viewport.
+  34 |   - **Organic Shapes**: Use `clip-path` or irregular `border-radius` (e.g., \`rounded-[2rem_1rem_4rem_2rem]\`) instead of perfect rectangles.
+
+Expression expected @ http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__e2c08166._.js:11193
